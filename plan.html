@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner – Badshahi Mosque – Explore Pakistan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header id="top" class="site-header">
+    <h1>Explore Pakistan: Badshahi Mosque</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="visit.html">Visitor Information</a>
+      <a href="plan.html">Trip Planner</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Plan Your Trip</h2>
+
+    <form action="#" method="get">
+
+      <fieldset>
+        <legend>Traveller Details</legend>
+
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autofocus>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mobile">Mobile number</label>
+        <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="11 digits starting with 03, for example 03001234567">
+
+        <label for="city">Departure city</label>
+        <input type="text" id="city" name="city" list="cities">
+        <datalist id="cities">
+          <option value="Lahore">
+          <option value="Islamabad">
+          <option value="Karachi">
+          <option value="Faisalabad">
+          <option value="Multan">
+        </datalist>
+
+        <label for="travellers">Travellers</label>
+        <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+      </fieldset>
+
+      <fieldset>
+        <legend>Trip Preferences</legend>
+
+        <label for="arrdate">Arrival date</label>
+        <input type="date" id="arrdate" name="arrdate" min="2026-12-04" required>
+
+        <label for="arrtime">Arrival time</label>
+        <input type="time" id="arrtime" name="arrtime">
+
+        <p>Trip type</p>
+        <input type="radio" id="solo" name="triptype" value="solo">
+        <label for="solo">Solo</label>
+        <input type="radio" id="family" name="triptype" value="family" checked>
+        <label for="family">Family</label>
+        <input type="radio" id="friends" name="triptype" value="friends">
+        <label for="friends">Friends</label>
+
+        <label for="transport">Transport</label>
+        <select id="transport" name="transport">
+          <optgroup label="By road">
+            <option value="car" selected>Car</option>
+            <option value="bus">Bus</option>
+          </optgroup>
+          <optgroup label="By air or rail">
+            <option value="train">Train</option>
+            <option value="flight">Flight</option>
+          </optgroup>
+        </select>
+
+        <p>Activities</p>
+        <input type="checkbox" id="photo" name="activities" value="photography">
+        <label for="photo">Photography</label>
+        <input type="checkbox" id="hiking" name="activities" value="hiking">
+        <label for="hiking">Hiking</label>
+        <input type="checkbox" id="food" name="activities" value="food-tour">
+        <label for="food">Food tour</label>
+        <input type="checkbox" id="history" name="activities" value="history-walk">
+        <label for="history">History walk</label>
+
+        <label for="budget">Budget per person (PKR)</label>
+        <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+
+        <label for="requests">Special requests</label>
+        <textarea id="requests" name="requests" rows="5" cols="40" maxlength="250"></textarea>
+
+        <input type="checkbox" id="agree" name="agree" value="yes" required>
+        <label for="agree">I agree to be contacted</label>
+      </fieldset>
+
+      <button type="submit">Send Plan</button>
+      <button type="reset">Clear</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <address>
+      Contact: <a href="mailto:info@example.com">info@example.com</a>
+    </address>
+    <p>Image credits: courtyard and minaret photos from Wikimedia Commons; dome photo from Tripadvisor; hero photo: [add original source here].</p>
+    <p>&copy; 2026 Explore Pakistan. All rights reserved.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
