@@ -1,0 +1,453 @@
+/*
+  Badshahi Mosque – Explore Pakistan
+  Theme colours:
+  1. Sandstone red  #9c3b22  (walls of the mosque)
+  2. Marble ivory   #faf6ef  (white marble domes, page background)
+  3. Gold           #b8923f  (accents)
+*/
+
+/* ---------- 1. Reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- 2. Body ---------- */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif; /* clean sans-serif, with fallbacks */
+  font-size: 1rem;                                    /* rem: relative to the root font size */
+  line-height: 1.75;
+  background-color: #faf6ef;
+  color: #33292a;
+  max-width: 1100px;                                  /* page is centred with max-width and auto margins */
+  margin: 0 auto;
+  padding: 0 20px;                                    /* px: fixed side space */
+}
+
+/* ---------- 3. Headings (grouped selector) ---------- */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2b1d18;
+  line-height: 1.25;
+  margin: 1.3em 0 0.5em;                              /* em: relative to the heading's own font size */
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.65rem;
+  letter-spacing: 0.5px;
+  padding-left: 14px;
+  border-left: 5px solid #b8923f;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: #9c3b22;
+}
+
+/* ---------- 4. ID selectors ---------- */
+#top {
+  background: linear-gradient(135deg, #2b1d18 0%, #4a2a1d 60%, #6b2f1d 100%);
+  padding: 34px 36px 22px;
+  margin-top: 20px;
+  border-radius: 16px 16px 0 0;
+}
+
+#top h1 {
+  color: #faf6ef;
+  margin: 0 0 18px;
+  font-size: 1.75rem;
+}
+
+#hero {
+  width: 100%;                                        /* %: image fills the width of its box */
+  max-height: 480px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;                                /* rounded corners on one image */
+  box-shadow: 0 10px 28px rgba(43, 29, 24, 0.28);
+}
+
+/* ---------- Text, lists, figure ---------- */
+p {
+  margin-bottom: 1em;
+}
+
+ol, ul {
+  margin: 0 0 1em 1.6rem;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+figure {
+  margin: 26px 0 10px;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #7a6a5d;
+  margin-top: 12px;
+}
+
+section {
+  margin-bottom: 2.2rem;
+}
+
+/* ---------- 5. Class: .card ---------- */
+.card {
+  padding: 24px;
+  border: 1px solid #eadfcc;
+  border-top: 4px solid #b8923f;
+  border-radius: 12px;
+  margin: 22px 0;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(43, 29, 24, 0.10);      /* rgba colour for a soft shadow */
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card img {
+  border-radius: 10px;
+  margin-top: 12px;
+  display: block;
+}
+
+/* ---------- 6. Descendant selectors ---------- */
+header nav a {
+  color: #e8dcc8;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-right: 28px;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  display: inline-block;
+}
+
+aside dt {
+  font-weight: 600;
+  color: #9c3b22;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 1em;
+}
+
+aside dd {
+  margin-left: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #efe5d3;
+}
+
+aside {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border-top: 4px solid #9c3b22;
+  box-shadow: 0 6px 18px rgba(43, 29, 24, 0.10);
+  align-self: flex-start;
+}
+
+aside h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  border-left: none;
+  padding-left: 0;
+}
+
+/* ---------- 7. Pseudo-classes ---------- */
+a {
+  color: #9c3b22;
+  text-decoration-color: rgba(156, 59, 34, 0.4);
+}
+
+a:hover {
+  color: #b8923f;
+}
+
+header nav a:hover {
+  color: #ffffff;
+  border-bottom: 2px solid #b8923f;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f3e8;
+}
+
+tbody tr:hover {
+  background-color: #f1e4cf;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #b8923f;
+  outline: 3px solid rgba(184, 146, 63, 0.30);
+}
+
+/* ---------- Details / FAQ ---------- */
+details {
+  background-color: #ffffff;
+  border: 1px solid #eadfcc;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(43, 29, 24, 0.06);
+}
+
+details[open] {
+  border-color: #b8923f;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #2b1d18;
+}
+
+details p {
+  margin: 12px 0 0;
+}
+
+/* ---------- 8. Tables ---------- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(43, 29, 24, 0.10);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+caption {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #9c3b22;
+  padding: 0 0 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #2b1d18;
+  color: #faf6ef;
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 13px 16px;
+  border-bottom: 1px solid #efe5d3;
+}
+
+tbody th {
+  background-color: #f1e7d6;
+  color: #2b1d18;
+}
+
+tfoot th,
+tfoot td {
+  background-color: #9c3b22;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* ---------- 9. Forms ---------- */
+form {
+  max-width: 740px;
+}
+
+fieldset {
+  border: 1px solid #eadfcc;
+  border-top: 4px solid #b8923f;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 26px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(43, 29, 24, 0.10);
+}
+
+legend {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #9c3b22;
+  padding: 0 12px;
+}
+
+label {
+  display: block;                                     /* each label on its own line */
+  margin-top: 16px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+form p {
+  margin: 18px 0 5px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+  width: 100%;
+  max-width: 460px;
+  padding: 11px 14px;
+  border: 1px solid #cbb994;
+  border-radius: 8px;                                 /* rounded inputs */
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #fffdf9;
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  display: inline;                                    /* radio and checkbox labels stay beside the box */
+  margin-right: 20px;
+  font-weight: normal;
+}
+
+input[type="range"] {
+  width: 100%;
+  max-width: 460px;
+  display: block;
+  accent-color: #9c3b22;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #9c3b22;
+}
+
+button {
+  background-color: #9c3b22;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button[type="reset"] {
+  background-color: #6d5f56;
+}
+
+button:hover {
+  background-color: #b8923f;                          /* hover colour for buttons */
+  color: #2b1d18;
+}
+
+/* ---------- 10. Page layout (flexbox) ---------- */
+.wrapper {
+  display: flex;
+  gap: 36px;
+  margin-top: 12px;
+}
+
+main {
+  flex: 3;                                            /* main takes more width than aside */
+  min-width: 0;
+}
+
+aside {
+  flex: 1;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #2b1d18;
+  color: #d9cbb5;
+  padding: 30px 36px;
+  margin: 44px 0 20px;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 0.9em;                                   /* em: slightly smaller than the surrounding text */
+}
+
+footer p {
+  margin-bottom: 0.5em;
+}
+
+footer a {
+  color: #b8923f;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
+
+/* ---------- 13. Images never overflow ---------- */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- 14. Media query (screens up to 700px) ---------- */
+@media (max-width: 700px) {
+  .wrapper {
+    flex-direction: column;                           /* main sits above aside */
+  }
+
+  header nav a {
+    display: block;                                   /* menu links one under another */
+    margin-bottom: 10px;
+  }
+
+  h1,
+  #top h1 {
+    font-size: 1.35rem;
+    letter-spacing: 2px;
+  }
+
+  #top {
+    padding: 22px;
+  }
+}
+
+/* ---------- 15. Specificity proof ---------- */
+/* Three conflicting rules for the same element: <header class="site-header" id="top"> */
+header {
+  border-bottom: 5px solid blue;                      /* element selector (weakest) */
+}
+
+.site-header {
+  border-bottom: 5px solid green;                     /* class selector (stronger) */
+}
+
+#top {
+  border-bottom: 5px solid #b8923f;                   /* ID selector (strongest) */
+}
+
+/*
+  Result: the header's bottom border is gold (#b8923f).
+  Reason: an ID selector (#top) has higher specificity than a class selector
+  (.site-header), and a class selector has higher specificity than an element
+  selector (header). The most specific rule wins, even though it is not the last one.
+*/
